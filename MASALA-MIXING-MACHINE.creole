@@ -24,7 +24,11 @@ A restaurant serves a variety of snacks on their evening menu. The guests desire
 **Have you gone through any DIY projects?
 
 
+{{https://github.com/f-division-2019-2020-odd/Repo-01/blob/master/PhotoGrid_1567256911212.jpg?raw=true|HG}}
 
+{{https://github.com/f-division-2019-2020-odd/Repo-01/blob/master/PhotoGrid_1567256934373.jpg?raw=true|GJ}}
+
+{{https://github.com/f-division-2019-2020-odd/Repo-01/blob/master/PhotoGrid_1567256951817.jpg?raw=true|GHFTY}}
   
 = INFORMATION COLLECTED BY VARIOUS SOURCES 
   |SL NO|Components used|Working principle|Links|

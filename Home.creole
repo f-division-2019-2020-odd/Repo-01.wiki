@@ -1,0 +1,114 @@
+= MASALA MIXING MACHINE
+=== Group information
+|Sl number|Name|Roll no|
+|1|Poorvi Dharwadkar|636|
+|2|Suman Antal|659|
+|3|Deepak Sunkannavar|651|
+|4|Shanthveer Sankangoudar|609|
+
+= NEED STATEMENT
+A restaurant serves a variety of snacks on their evening menu. The guests desire different types and level of spices on the snacks. The chef wants an automated solution that can help the guests select the desired type and level of spices for any snack. The snack and spices should be mixed by the machine consistently before serving.
+
+= PERTINENT INFORMATION
+**What kind of information sources are to be searched?**
+
+**What are the existing solutions to the problem?**
+
+  Machine which mixes the snacks at a small scale [https://youtu.be/bhUYtZUGP40]
+ 
+  The machine which uses manual labour to mix the ingredients [https://youtu.be/fVpMdWK7qjM]
+
+  Fully automatic snack mixing machine in large scale industries [https://youtu.be/0yQ_56MqC01]
+ 
+
+**Have you gone through any DIY projects?
+
+  
+= INFORMATION COLLECTED BY VARIOUS SOURCES 
+  |SL NO|Components used|Working principle|Links|
+  |1|  |  |  |
+  |2|  |  |  |
+  |3|  |  |  |
+  |4|  |  |  |
+
+= Problem definition
+  questionnaire
+
+USER:Chef 
+
+ENGINEERS:Poorvi,Suman,Deepak,Shanthveer
+
+|SL NO|Questions|Answers|
+|1|  |  |
+|2|  |  |
+|3|  |  |
+|4|  |  |
+|5|  |  |
+|6|  |  |
+|7|  |  |
+|8|  |  |
+|9|  |  |
+|10|  |  |
+
+= FRAMING OBJECTIVES
+
+* Design a masala mixing machine that will prepare the snack according to the customers choice.
+
+* Machine should be compact and portable.
+
+* The machine should have good battery backup incase of powercuts.
+
+* It should be maintainance free.
+
+* The design and fabrication of the machine must be fetching.
+
+
+= PRIORITY TABLE 
+
+|Objectives|compact and portable|good battery backup|maintenance free| fetchy design and fabrication|score|
+|compact and portable| *** |0  |0  |1  |1  |
+|good batttery backup| 1 |***  | 1 | 1 |3  |
+|maintainance free| 1 | 0 |***  |1  | 2 | 
+|fetchy design and fabrication| 0 | 0 | 0 | *** | 0 |
+
+= PRIORITY LIST
+
+1 Good battery backup
+
+2 Maintanance free
+
+3 Compact and portable
+
+4 Fetchy design and fabrication
+ 
+= VERSION 1.1
+
+Design a snack masala mixing machine that will prepare the snack according to the customer choice. It should be compact and portable. The machine should have good battery backup in case of power cuts, and it must be maintainance free. The design and fabrication of the machine must be fetching. 
+
+= IDENTIFYING CONSTRAINTS
+ 
+1. Cost of a machine should be below Rs 4000.
+
+2. The machine should weigh around 1kg and it should be of dimensions 2*1*1 feet.
+
+3. It should prepare the snack within 3 minutes.
+
+= VERSION 1.2
+
+Design a snack masala mixing machine which should prepare the snack according to the customers choice. It should be compact and portable. Machine should cost below Rs 4000. Machine should weigh around 1 kg with the dimensions 2*1*1 feet, and should prepare the snack within 3 minutes.
+
+= FUNCTIONS
+ 
+1. The machine should have the potential of appropriate mixing.
+
+2. It should have a storage capacity of 600 grams.
+
+3. It should indicate the completion of the process by ringing a buzzer.
+
+= VERSION 1.3
+
+Design a snack masala mixing machine that will prepare the snack according to the customer choice. It should be compact and portable. The machine should have good battery backup in case of power cuts, and it must be maintainance free. The design and fabrication of the machine must be fetching.  Machine should cost below Rs 4000. Machine should weigh around 1 kg with the dimensions 2*1*1 feet, and should prepare the snack within 3 minutes. It should have the potential of appropriate mixing. Storage capacity should be of 600 grams. It should indicate the completion of process by ringing a buzzer.
+
+
+
+

@@ -45,18 +45,19 @@ USER:Chef
 ENGINEERS:Poorvi,Suman,Deepak,Shanthveer
 
 |SL NO |                 |Questions|                                                 |Answers|
-|1|        |what problems are you facing in your day today lif   ||as customers are more in hotel ,they are accpecing more 
-                                                                   spices in snacks for that we need automatic masala 
-                                                                       mixing machine 
-|2|  |  |
-|3|  |  |
-|4|  |  |
-|5|  |  |
-|6|  |  |
-|7|  |  |
-|8|  |  |
-|9|  |  |
-|10|  |  |
+|1|        |what problems are you facing in your day today life  ||as customers are more in hotel ,they are accpecing more 
+                                                                    spices in snacks for that we need automatic masala 
+                                                                         mixing machine 
+|2|  |what is the minimum cost of the machine                   |                |the minimum cost of the machine is 3000 
+                                                                                Rupees 
+|3|  |How many types of masala it should compete   ||4 to 5 types of masala it should compete |
+|4|  |what is the space do you have to keep the machine   ||2*2 feet is the space required for machine 
+|5|  |was machine must be portable  ||yes machine must be portable and lite weight |
+|6|  | wheathere you want battery supply ,switch board system ,shell ,remote controller  ||we want battery supply for machine |
+|7|  | What is the duration of the machine to complete the mixing of masala for one plate  ||it should take 2 to 3 minutes to serve one plate
+|8|  |do you want anyotehre features in this machine |  |machine must be easily operated ,so that uneducated people can also use it easily 
+|9|  |do you have enough space to store it when not in use   ||it should have folding option to store in a place as compact as possible 
+|10|  |what is the last date to furnishing the machine   ||within the week it should be furnished |
 
 = FRAMING OBJECTIVES
 

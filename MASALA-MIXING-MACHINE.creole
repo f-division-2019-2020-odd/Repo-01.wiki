@@ -45,7 +45,7 @@ USER:Chef
 ENGINEERS:Poorvi,Suman,Deepak,Shanthveer
 
 |SL NO|Questions|Answers|
-|1|  |  |
+|1|  |what problems are you facing in your day today life   ||as customers are more in hotel ,they are accpecing more spices in snacks for that we need automatic masala mixing machine 
 |2|  |  |
 |3|  |  |
 |4|  |  |

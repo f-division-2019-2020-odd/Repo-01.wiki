@@ -32,7 +32,7 @@ A restaurant serves a variety of snacks on their evening menu. The guests desire
   
 = INFORMATION COLLECTED BY VARIOUS SOURCES 
   |SL NO|Components used|Working principle|Links|
-  |1|  |  |  |
+  |1|Blades,container,motor,arduinoboard,potentiometer  | The blades which help in mixing are attached to the motor and the motor speed and direction is controlled by an arduino board and potentiometer. When the snacks and masala are loaded in the mixer machine the blades of different shapes and sizes rotate and help in mixing. | https://youtu.be/tfQZmfD6cPg |
   |2|  |  |  |
   |3|  |  |  |
   |4|  |  |  |

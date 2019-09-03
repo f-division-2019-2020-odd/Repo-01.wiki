@@ -33,9 +33,9 @@ A restaurant serves a variety of snacks on their evening menu. The guests desire
 = INFORMATION COLLECTED BY VARIOUS SOURCES 
   |SL NO|Components used|Working principle|Links|
   |1|Blades,container,motor,arduinoboard,potentiometer  | The blades which help in mixing are attached to the motor and the motor speed and direction is controlled by an arduino board and potentiometer. When the snacks and masala are loaded in the mixer machine the blades of different shapes and sizes rotate and help in mixing. | https://youtu.be/tfQZmfD6cPg |
-  |2|dc motor,plastic box,wires,switch board,blades  |  |https://youtu.be/Z2  |
-  |3|  |  |  |
-  |4|  |  |  |
+  |2|dc motor,plastic box,wires,switch board,blades|when is connected to the switch. Blades are rotated then masala gets mixed with snacks    |  https://youtu.be/Z2zK6UAEOGk  |
+  |3|steel vessel,water pipes,rods,switchboard ,wires,motor  |when motor is connected to switch. rods start rotating and mixes the masala with snack appropriatly    |https://youtu.be/P0wsn5NLm9g  |
+  |4|battery,fins ,gear dc motor ,supporting rods  |when battery is connected to fins and supporting rods  start  to rotate and than mixing process takes place.  |https://youtu.be/JVyhF69O6Oc |
 
 = Problem definition
   questionnaire

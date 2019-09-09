@@ -1,3 +1,7 @@
+
+
+----
+
 = MASALA MIXING MACHINE
 === TEAM -1
 === SNACKS NAME-French fries
@@ -7,6 +11,7 @@
 |2|Suman Antal|659|
 |3|Deepak Sunkannavar|651|
 |4|Shanthveer Sankangoudar|609|
+ ----
 
 = NEED STATEMENT
 A restaurant serves a variety of snacks on their evening menu. The guests desire different types and level of spices on the snacks. The chef wants an automated solution that can help the guests select the desired type and level of spices for any snack. The snack and spices should be mixed by the machine consistently before serving.
@@ -58,6 +63,7 @@ Safe to use
   |2|dc motor,plastic box,wires,switch board,blades|when is connected to the switch. Blades are rotated then masala gets mixed with snacks    |  https://youtu.be/Z2zK6UAEOGk  |
   |3|steel vessel,water pipes,rods,switchboard ,wires,motor  |when motor is connected to switch. rods start rotating and mixes the masala with snack appropriatly    |https://youtu.be/P0wsn5NLm9g  |
   |4|battery,fins ,gear dc motor ,supporting rods  |when battery is connected to fins and supporting rods  start  to rotate and than mixing process takes place.  |https://youtu.be/JVyhF69O6Oc |
+ ----
 
 = Problem definition
   questionnaire

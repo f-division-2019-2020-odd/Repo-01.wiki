@@ -84,7 +84,7 @@ ENGINEERS:Poorvi,Suman,Deepak,Shanthveer
 
 * Machine should be compact and portable.
 
-* The machine should have good battery backup incase of powercuts.
+* Five  different spices should be used.
 
 * It should be hygenic .
 
@@ -95,15 +95,15 @@ ENGINEERS:Poorvi,Suman,Deepak,Shanthveer
 
 = PRIORITY TABLE 
 
-|Objectives|compact and portable|good battery backup|hygine| low price|score|
+|Objectives|compact and portable|five different spices |hygine| low price|score|
 |compact and portable| *** |0  |0  |1  |1  |
-|good batttery backup| 1 |***  | 1 | 1 |3  |
+|five different spices | 1 |***  | 1 | 1 |3  |
 |hygine| 1 | 0 |***  |1  | 2 | 
 |low price| 0 | 0 | 0 | *** | 0 |
 
 = PRIORITY LIST
 
-1 Good battery backup
+1 five different spices should be used 
 
 2  hygenic
 
@@ -113,7 +113,7 @@ ENGINEERS:Poorvi,Suman,Deepak,Shanthveer
  
 = VERSION 1.1
 
-Design a snack masala mixing machine that will prepare the snack according to the customer choice. It should be compact and portable. The machine should have good battery backup in case of power cuts, and it must be hygenic. The design and fabrication of the machine must be aesthentic.The machine should be low cost. 
+Design a snack masala mixing machine that will prepare the snack according to the customer choice. It should be compact and portable. The machine should have five different spices , and it must be hygenic. The design and fabrication of the machine must be aesthentic.The machine should be low cost. 
 
 = IDENTIFYING CONSTRAINTS
  
@@ -144,7 +144,7 @@ Design a snack masala mixing machine which should prepare the snack according to
 
 = VERSION 1.3
 
-Design a snack masala mixing machine which should prepare the snack according to the customers choice. It should be compact and portable. Machine should be of low cost i.e below Rs 4000. Machine should weigh around 1 kg with the dimensions 2*1*1 feet, masala should be machine should be prepared within 3 months and should prepare the snack within 3mins. It should have the potential of appropriate mixing. Storage capacity should be of 600 grams. It should alert user through voice message,buzzer or LED.
+Design a snack masala mixing machine which should prepare the snack according to the customers choice. It should be compact and portable. Machine should have five different types of spices . Machine should be of low cost i.e below Rs 4000. Machine should weigh around 1 kg with the dimensions 2*1*1 feet, masala should be machine should be prepared within 3 months and should prepare the snack within 3mins. It should have the potential of appropriate mixing. Storage capacity should be of 600 grams. It should alert user through voice message,buzzer or LED.
 
 
 ----

@@ -3,6 +3,9 @@
 |material used -snacks,spices|prepared flavoured snacks|
 |data-user choice|snack with choiced level of spice prepared|
 
+**BLACK BOX**
+
+
 
 
 === MORPHOLOGICAL CHART

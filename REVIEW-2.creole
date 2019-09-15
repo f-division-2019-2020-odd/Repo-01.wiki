@@ -4,14 +4,14 @@
 |data-user choice|snack with choiced level of spice prepared|
 
 **BLACK BOX**
-{{https://github.com/f-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(3).png?raw=true|FFG}}
+
 
 **FUNCTION TREE**
 {{https://github.com/f-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(1).png?raw=true|SSS}}
 
 === MORPHOLOGICAL CHART
 
-
+{{https://github.com/f-division-2019-2020-odd/Repo-01/blob/master/screen%204.png?raw=true|ppppp}}
 
 
 

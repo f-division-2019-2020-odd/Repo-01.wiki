@@ -7,7 +7,6 @@
 {{https://github.com/f-division-2019-2020-odd/Repo-01/blob/master/BLACK%20BOX.png?raw=true|PPP}}
 
 **GLASS BOX**
-{{https://github.com/f-division-2019-2020-odd/Repo-01/blob/master/glass%20box.png?raw=true|iii}}
 
 **FUNCTION TREE**
 {{https://github.com/f-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(1).png?raw=true|SSS}}

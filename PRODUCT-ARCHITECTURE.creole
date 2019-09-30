@@ -52,6 +52,17 @@ energy interactions: Energies that must be transmitted or shielded between subsy
 
 Data interactions: Signals (electrical,visual)that must be processed from one subsystem to the next.
 
+**LIST OF SUBSYSTEMS**
+
+|SL.NO|SUB SYSTEM NAME|
+|1|USER INPUT|
+|2|STORAGE |
+|3|MIXING|
+|4|ALERTING USER|
+
+**SUB SYSTEM -1 : USER INPUT**
+|INTERACTIONS|STORA
+
 
 
 

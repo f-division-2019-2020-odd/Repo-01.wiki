@@ -40,6 +40,14 @@ design idea 3
 |homogenous mixture|12|As fibre fins are used there is no proper mixing|
 |low price|-1|since there is no use of heavy materials are used price of the machine is low|
 
+|SYSTEM INTERACTIONS DETAILS:|
+
+Material interactions: Solids,liquids and gases that flow from one subsystem to next.
+
+energy interactions: Energies that must be transmitted or shielded between subsystem.
+
+Data interactions: Signals (electrical,visual)that must be processed from one subsystem to the next.
+
 
 
 

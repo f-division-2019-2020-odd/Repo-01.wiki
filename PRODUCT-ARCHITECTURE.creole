@@ -26,7 +26,7 @@ DESIGN IDEA 1
 |HYGIENE|18|AS the mixing process takes place in closed container. so there is no chance of contact between machine and surrounding|
 |compact and portable|8|as heavy weight machine are used  to construct the machine.so it is not suitable for carrying when compared to other three machines|
 |homogenous mixture|12|As mixing process is tumbling the snacks get well mixed with masala and there is no chance for crushing of snacks|
-|Low price| |As heavy and good quality machines are used there is no scope for low price|
+|Low price|-1 |As heavy and good quality machines are used there is no scope for low price|
 
 DESIGN IDEA 2
 |OBJECTIVES|SCORE GIVEN|JUSTIFICATION|

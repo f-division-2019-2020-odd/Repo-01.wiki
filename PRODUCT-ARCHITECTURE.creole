@@ -28,7 +28,7 @@ DESIGN IDEA 1
 |homogenous mixture|12|As mixing process is tumbling the snacks get well mixed with masala and there is no chance for crushing of snacks|
 |Low price| |As heavy and good quality machines are used there is no scope for low price|
 
-Design idea 2
+DESIGN IDEA 2
 |OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
 |hygiene|-18|as it is open jar hygiene is not properly maintained. and also dispensing process is done manualy|
 |compact and portable|-8|it is having less weight so it is easily portable.|
@@ -36,7 +36,7 @@ Design idea 2
 |low price|1|As there is less expensive materials like rods,jar etc it is of low price|
 
 
-design idea 3
+DESIGN IDEA 3
 
 |OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
 |hygiene|9|As some process is manually done so there is no scope for hygiene|

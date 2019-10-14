@@ -4,8 +4,11 @@
 * ELECTRONIC CIRCUIT DIAGRAM  
 
 **  FOR SUBSYSTEM 1 AND SUBSYSTEM 2 : USER INPUT & STORAGE 
+     [[sdsdds][https://github.com/f-division-2019-2020-odd/Repo-01/blob/master/exploration%20cir%203.png?raw=true]]
+
 
 ** FOR SUBSYSTEM 3 : MIXING 
+    
 
 * FLOW CHART 
 

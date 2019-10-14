@@ -1,6 +1,6 @@
 = MASALA MIXING MACHINE
 === TEAM -1
-=== SNACKS NAME-French fries
+=== SNACKS NAME-nachos
 === Group information
 |Sl number|Name|Roll no|
 |1|Poorvi Dharwadkar|636|

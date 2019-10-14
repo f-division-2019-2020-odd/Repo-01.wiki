@@ -7,7 +7,6 @@ ENGINEERS:Poorvi,Suman,Deepak,Shanthveer
 
 |SL No |Questions|   Answers|
 |1| what problems are you facing in your day today life  |as customers are many in hotel ,they are expecting different level of spices in snacks for that we need automatic masala mixing machine|
-                                                                         
 |2| what is the minimum cost of the machine              | the minimum cost of the machine Rs3000| 
 |3| How many types of masala it should compete   |4 to 5 types of masala it should compete |
 |4| what is the space do you have to keep the machine |2*2 feet is the space required for machine |

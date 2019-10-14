@@ -9,8 +9,6 @@
 
 ** FOR SUBSYSTEM 3 : MIXING 
     [[hgjgj][https://github.com/f-division-2019-2020-odd/Repo-01/blob/master/exp%20circuit%203.png?raw=true]]
-    
-
 * FLOW CHART 
 
 ** FOR SUBSYSTEM 1 AND SUBSYSTEM 2 : USER INPUT & STORAGE 

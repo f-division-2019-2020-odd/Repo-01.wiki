@@ -12,7 +12,7 @@
 * FLOW CHART 
 
 ** FOR SUBSYSTEM 1 AND SUBSYSTEM 2 : USER INPUT & STORAGE 
-
+    [[sssss][https://github.com/f-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(8).png?raw=true]]
 ** FOR SUBSYSTEM 3 : MIXING 
     [[kkkkko][https://github.com/f-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(7).png?raw=true]]
 

@@ -4,7 +4,7 @@
 * ELECTRONIC CIRCUIT DIAGRAM  
 
 **  FOR SUBSYSTEM 1 AND SUBSYSTEM 2 : USER INPUT & STORAGE 
-     [[sdsdds][https://github.com/f-division-2019-2020-odd/Repo-01/blob/master/exploration%20cir%203.png?raw=true]]
+     
 
 
 ** FOR SUBSYSTEM 3 : MIXING 
@@ -26,7 +26,7 @@
 |5|servo motor| |SG 90|3| |
 |6|rack and pinion gears| | |1| |
 |7|nylon rods| |diameter 4cm and length |2| |
-
+|8|relay module| |2 switch relay|1| |
 ** BOM FOR MIXING 
 |SL.NO|PART NAME|MATERIALS WITH WHICH PART IS MADE|DESCRIPTION ABOUT THE PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED|
 |1|large container|plastic| |1|cutting|

@@ -19,19 +19,19 @@
 * BILL OF MATERIALS 
 ** BOM FOR USER INPUT & STORAGE 
 |SL.NO|PART NAME|MATERIALS WITH WHICH PART IS MADE|DESCRIPTION ABOUT THE PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED|
-|1|container|foam sheet|10*10cm |2|cutting|
+|1|container|plastic|10*10cm |4|cutting|
 |2|arduino mega| |AT2560|1| |
-|3|dc motor| |12 volt|1| |
-|4|push buttons| | |3| |
-|5|relay module| |2 switch relay module|2| |
-|6|rack and pinion gears| | |2| |
-|7|steel rods| |diameter 4cm and length |2| |
+|3|dc motor| | 15 rpm  |1| |
+|4|push buttons| | |4| |
+|5|servo motor| |SG 90|3| |
+|6|rack and pinion gears| | |1| |
+|7|nylon rods| |diameter 4cm and length |2| |
 
 ** BOM FOR MIXING 
 |SL.NO|PART NAME|MATERIALS WITH WHICH PART IS MADE|DESCRIPTION ABOUT THE PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED|
-|1|large container|steel| |1|cutting|
+|1|large container|plastic| |1|cutting|
 |2|rubber flap| | |2| |
-|3|dc motor| | |1| |
+|3|dc motor| | |1|30 rpm and 12 volt |
 
 ** BOM FOR ALERTING USER
 |SL.NO|PART NAME|MATERIALS WITH WHICH PART IS MADE|DESCRIPTION ABOUT THE PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED|

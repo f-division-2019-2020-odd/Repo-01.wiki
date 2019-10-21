@@ -27,12 +27,14 @@
 |6|rack and pinion gears| | |1| |
 |7|nylon rods| |diameter 4cm and length |2| |
 |8|relay module| |2 switch relay|1| |
+|9|pvc pipes| | |4| |
+|10|hooks| | |4| |
 ** BOM FOR MIXING 
 |SL.NO|PART NAME|MATERIALS WITH WHICH PART IS MADE|DESCRIPTION ABOUT THE PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED|
 |1|large container|plastic| |1|cutting|
 |2|rubber flap| | |2| |
 |3|dc motor| | |1|30 rpm and 12 volt |
-
+|4|pvc pipe| | |1| |
 ** BOM FOR ALERTING USER
 |SL.NO|PART NAME|MATERIALS WITH WHICH PART IS MADE|DESCRIPTION ABOUT THE PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED|
 |1|buzzer| | |1| |

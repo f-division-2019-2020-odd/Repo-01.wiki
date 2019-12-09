@@ -7,11 +7,11 @@ B)FABRICATION PLAN:
 2]pipe stand:The pipe stand of 20cmof 4 and 14cm  both are connected to connnected which is of radius 2.5cm. these are fixed to plywood by making hole through it at 2.5 cm radius .
 
 C)INTERACTION ASPECT DETAILS:
-Input unit	Mixing unit	Notification
-Energy	NO	No	No
-Material	No	Yes	No
-Data	Yes	No	NO
-Spatial	No	Yes	No
+ |     |Input unit|Mixing unit|Notification|
+ |Energy|NO|No|No|
+ |Material|No|Yes|No|
+ |Data|Yes|No|NO|
+ |Spatial|No|Yes|No|
 MATERIAL INTERACTION: There is a interaction of materials with mixing unit as spices and snacks are transferred by dispensing unit to mixing unit.
 
 DATA INTERACTION: There is a data interaction between dispensing and input unit because until and unless user gives commands through potentio meter servos attached to pipes wont move and dispensing dose not occurs.

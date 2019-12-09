@@ -5,11 +5,11 @@ the fabrication of this system involves the usage of two  plastic jars and attac
 
 |INTERACTION ASPECT DETAILS|
 
-|Subsystem||Subsystem|
- |Energy interaction|   |0||0|
-|Data interaction|     |1||0|
-|Material interaction  |1||0|
-|Spatial interaction|  |0||0|
+ | |Subsystem 2|Subsystem|
+ |Energy interaction|0|0|
+ |Data interaction|1|0|
+ |Material interaction|1|0|
+ |Spatial interaction|0|0|
  
 Explanation:Subsystem 1 and 2 are two dependent subsystems,so there will be interactions .Subsystem 1 will mix the masala with moog dal and send the data to subsystem 2 to dispense and also starts the servo motor in subsystem 2.
 

@@ -1,0 +1,6 @@
+==THE GIANT MIXER
+THE GIANT MIXER is what we came up with for the given need statement SNACK MASALA MIXING . The problem identified in this aspect is, one cannot eagerly store, mix and dispense snacks and spices at the same time. Our machine The giant mixer is an evident solution for the problem identified. The machine is completely automated to reduce human efforts as it is controlled by potentiometers. It stores 3 kinds of spices and one kind of snacks. Storing is  through servo motors controlled by potentiometers. Mixing involves tumbling i,e the mixing container rotates in 360 degree with the help of DC motor controlled by switch. Finally, the mixed snacks is dispensed from the mixing unit manually. So, this was the overview of the solution.
+
+==FUTURE SCOPE:
+The machine works fine, as it is automated it reduces human effort and we can rely on it. This machine can be used in restaurants which reduces work load on chief. As per performance testing, the machine can mix snacks and spices consistently and continuously for 2-3 hours. Machine is controlled by potentiometers  which makes it user friendly. Not only in restaurants this machine can also be used in house for mixing light spices and snacks.
+

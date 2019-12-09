@@ -1,24 +1,27 @@
-BUILDING PHASE
-A)SUBSYSTEM NAME:Dispensing of Spices and snacks.
+**BUILDING PHASE**
+**A)SUBSYSTEM NAME:Dispensing of Spices and snacks.**
 
-B)FABRICATION PLAN:
+**B)FABRICATION PLAN:**
 1]snacks and masala box:snacks and masala boxs are made hole so that both are passed through container easily.these holes are covered by  2mm foam sheet which are controlled by servomotors for diffrent box at 90*.
 
 2]pipe stand:The pipe stand of 20cmof 4 and 14cm  both are connected to connnected which is of radius 2.5cm. these are fixed to plywood by making hole through it at 2.5 cm radius .
 
-C)INTERACTION ASPECT DETAILS:
+**C)INTERACTION ASPECT DETAILS:**
  |     |Input unit|Mixing unit|Notification|
  |Energy|NO|No|No|
  |Material|No|Yes|No|
  |Data|Yes|No|NO|
  |Spatial|No|Yes|No|
-MATERIAL INTERACTION: There is a interaction of materials with mixing unit as spices and snacks are transferred by dispensing unit to mixing unit.
+**MATERIAL INTERACTION:** 
+ There is a interaction of materials with mixing unit as spices and snacks are transferred by dispensing unit to mixing unit.
 
-DATA INTERACTION: There is a data interaction between dispensing and input unit because until and unless user gives commands through potentio meter servos attached to pipes wont move and dispensing dose not occurs.
+**DATA INTERACTION:**
+There is a data interaction between dispensing and input unit because until and unless user gives commands through potentio meter servos attached to pipes wont move and dispensing dose not occurs.
 
-SPATIAL INTERACTION: WE can see spatial interaction between dispensing unit and mixing unit, as they are connected to each other by the means of pipe.
+**SPATIAL INTERACTION:**
+ WE can see spatial interaction between dispensing unit and mixing unit, as they are connected to each other by the means of pipe.
 
-D)CODE:
+**D)CODE:**
 #include <Servo.h>
 
 Servo cornservo ;
@@ -155,4 +158,4 @@ else if (c == '4')
 }
 } }
 
-Built SUBSYSTEM PICTURES:
+**Built SUBSYSTEM PICTURES:**

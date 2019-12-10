@@ -28,3 +28,4 @@ USER INPUT:
  There is data interaction between notification unit and mixing unit. As mixing unit dispenses the mixed snacks.
 
 **THE BUILT SUBSYSTEM PICTURES:**
+{{https://github.com/f-division-2019-2020-odd/Repo-01/blob/master/WhatsApp%20Image%202019-12-10%20at%209.48.58%20AM.jpeg?raw=true|hhhhhh}}
